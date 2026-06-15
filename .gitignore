@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+
+# Ignorar documentos
+*.pdf
+*.docx
+
+# Ignorar dados pesados se necessário (opcional)
+# data/
+
+# Ignorar outputs gerados
+outputs/
