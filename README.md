@@ -1,6 +1,6 @@
 # Classificador de Síndromes Genéticas a partir de Embeddings
 
-Este repositório contém um projeto de Machine Learning para desenvolvimento pessoal focado na classificação de síndromes genéticas a partir de embeddings de imagens utilizando o algoritmo K-Nearest Neighbors (KNN). O projeto demonstra o uso de redução de dimensionalidade e avaliação de métricas de distância em dados multidimensionais.
+Este repositório contém um projeto de Machine Learning focado na classificação de síndromes genéticas a partir de embeddings de imagens utilizando o algoritmo K-Nearest Neighbors (KNN). O projeto demonstra o uso de redução de dimensionalidade e avaliação de métricas de distância em dados multidimensionais.
 
 ## 1. Visão Geral
 

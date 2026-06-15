@@ -13,8 +13,4 @@ venv/
 *.pdf
 *.docx
 
-# Ignorar dados pesados se necessário (opcional)
-# data/
-
-# Ignorar outputs gerados
-outputs/
+docs/
